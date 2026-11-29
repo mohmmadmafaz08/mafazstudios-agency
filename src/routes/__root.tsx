@@ -113,10 +113,7 @@ function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
       <head>
-        <meta
-          name="asimply-site-verification"
-          content="asimply-verification-00c62acc813c1106c6ec206eddfd53039e8f691787f3956fac4da38b6678af46"
-        />
+        <meta name="asimply-site-verification" content="asimply-verification-a859681048877a38615c67f75363fe3d139571223ee3c2176dc24bacdfd2402e" />
         <HeadContent />
       </head>
       <body>
